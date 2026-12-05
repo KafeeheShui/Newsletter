@@ -1,7 +1,7 @@
 name: Newsletter
 
 # Elke maandag; run-edition.mjs bouwt alleen in EVEN ISO-weken (tenzij force=true).
-# Vier edities: hoofd (NL/BE/FR/DE + UK/DK), Frankrijk (FR), Duitsland (DE), Spanje/Portugal (iberia).
+# Nederland, Frankrijk, Duitsland, Iberië en België.
 # Hoofdmail draait EERST en zonder continue-on-error; fr/de erna op continue-on-error.
 # test_to: overschrijft alle ontvangers (voor veilig testen naar je eigen inbox).
 
@@ -51,7 +51,7 @@ jobs:
           node-version: "20"
       - run: npm install
 
-      - name: Hoofdmail (NL/BE/FR/DE + trendwatch)
+      - name: Hoofdmail (Nederland)
         env:
           PROFILE: main
           NEWSLETTER_TO_DEFAULT: info@erasauna.nl
@@ -110,13 +110,29 @@ jobs:
             NEWSLETTER_TO="$TO" node send-newsletter.mjs "$DIR/newsletter.html" "$SUBJ"
           fi
 
+      - name: België-editie (Nederlands)
+        id: belgium
+        env:
+          PROFILE: be
+          NEWSLETTER_TO_DEFAULT: info@erasauna.nl,${{ vars.NEWSLETTER_TO_BE }}
+        run: |
+          OUT=$(node run-edition.mjs); echo "$OUT"
+          DIR=$(echo "$OUT" | sed -n 's/^EDITIONDIR=//p'); SUBJ=$(echo "$OUT" | sed -n 's/^SUBJECT=//p')
+          [ -z "$DIR" ] && { echo "geen editie deze week"; exit 0; }
+          python3 md-to-email.py "$DIR/newsletter.md" > "$DIR/newsletter.html"
+          if [ "${{ github.event_name == 'schedule' || inputs.send }}" = "true" ]; then
+            TO="${{ inputs.test_to }}"; [ -z "$TO" ] && TO="$NEWSLETTER_TO_DEFAULT"
+            NEWSLETTER_TO="$TO" node send-newsletter.mjs "$DIR/newsletter.html" "$SUBJ"
+          fi
+
       - name: Archiveer alle edities
+        if: always()
         run: |
           git config user.name "eräSauna"
           git config user.email "info@erasauna.nl"
           git add state/
           git commit -m "edities $(date -u +%F)" || echo "geen wijzigingen"
-          git push || echo "push overgeslagen"
+          git push
 
       - name: Upload edities als artifact
         uses: actions/upload-artifact@v4
