@@ -6,7 +6,7 @@
 //
 // PROFILE=main|fr|de|iberia (default main). Keys: GOOGLE_API_KEY (1-3), ANTHROPIC_API_KEY (4).
 
-import { mkdir, writeFile } from "node:fs/promises";
+import { readFile, mkdir, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { blocksForDate } from "./lib/cadence.mjs";
@@ -58,31 +58,40 @@ async function main() {
   const seen = await loadSeen(memoryRoot);
   console.log(`[${PROFILE}/geheugen] ${seen.developments.length} eerder behandeld`);
 
+  const marker = join(memoryRoot,"funding-last.txt");
+  const eligible = ["main","be"].includes(PROFILE);
+  const last = eligible ? await readFile(marker,"utf8").catch(e=>{if(e.code==="ENOENT")return "";throw e}) : "";
+  const fundingSince = eligible && last.slice(0,7)!==publishDate.slice(0,7)
+    ? last || new Date(now.getTime()-45*86400000).toISOString().slice(0,10) : null;
+  const fundingRule = fundingSince ? " Maandelijkse crowdfunding: neem ook nieuwe campagneontwikkelingen sinds "+fundingSince+" vóór de editieperiode mee. Vermeld echte datum, locatie, initiatiefnemer, bron, doelbedrag, opgehaald bedrag, deadline en status waar bekend. Financiering bewijst geen opening. Ook indoor en vroege projecten toelaten." : "";
+  const researchFocus = (profile.focus || "") + fundingRule;
   const candidates = await collect({
+    fundingSince,
     markets: profile.markets,
     trendwatch: profile.trendwatch && activeKeys.includes("trendwatch"),
     filterModel: MODELS.filter,
-    focus: profile.focus,
+    focus: researchFocus,
     ledger,
   });
   console.log(`[${PROFILE}/collect] ${candidates.length} kandidaten`);
 
-  const { kept, rejected } = await filterCandidates({ candidates, model: MODELS.filter, ledger, focus: profile.focus });
+  const { kept, rejected } = await filterCandidates({ candidates, model: MODELS.filter, ledger, focus: researchFocus });
   console.log(`[${PROFILE}/filter] ${kept.length} door, ${rejected.length} afgewezen`);
 
   const { newItems, updates, droppedRepeat } = await dedupAgainstSeen({ candidates: kept, seen, model: MODELS.filter, ledger });
   console.log(`[${PROFILE}/geheugen] ${newItems.length} nieuw, ${updates.length} updates, ${droppedRepeat} al behandeld`);
 
-  const findings = await readItems({ items: [...newItems, ...updates], model: MODELS.reader, ledger, focus: profile.focus });
+  const findings = await readItems({ items: [...newItems, ...updates], model: MODELS.reader, ledger, focus: researchFocus });
   console.log(`[${PROFILE}/read] ${findings.length} findings`);
 
-  const audit = await auditRejected({ rejected, size: AUDIT_SAMPLE_SIZE, model: MODELS.auditor, ledger, focus: profile.focus });
+  const audit = await auditRejected({ rejected, size: AUDIT_SAMPLE_SIZE, model: MODELS.auditor, ledger, focus: researchFocus });
   console.log(`[${PROFILE}/audit] ${audit.checked} gecontroleerd, ${audit.missed.length} mogelijk gemist`);
 
   const editionSections = profile.sectionKeys
     ? profile.sectionKeys.map((key) => active.find((block) => block.key === key)).filter(Boolean)
     : active;
   const meta = { week, editionLabel, periodStart, periodEnd, publishDate, active: editionSections, marketsLabel: profile.marketsLabel };
+  if (fundingSince) meta.active = [...meta.active,{id:"CF",title:fundingRule}];
   const { markdown } = await synthesize({
     model: MODELS.editorial,
     meta,
@@ -98,6 +107,7 @@ async function main() {
   await writeFile(join(editionDir, "newsletter.md"), markdown, "utf8");
   await writeFile(join(editionDir, "findings.json"), JSON.stringify(findings, null, 2), "utf8");
   await writeFile(join(editionDir, "audit.json"), JSON.stringify(audit, null, 2), "utf8");
+  if(fundingSince) await writeFile(marker,publishDate,"utf8");
   await watch?.done();
   const total = await ledger.save();
 
