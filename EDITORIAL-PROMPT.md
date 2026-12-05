@@ -80,3 +80,7 @@ Begin de nieuwsbrief met een kop: "# eräSauna Market & Location Intelligence",
 met weeknummer, periode, markten en publicatiedatum. Neem alleen de secties op
 die de gebruiker voor deze editie opgeeft, in die volgorde. Lege sectie kort
 weglaten.
+
+
+SPECIFIEK VOOR MARKTEN EXACT NEDERLAND
+Deze regels hebben voorrang op alle eerdere instructies. Kop "# eräSauna Nederland | Concurrenten, wellness en locaties". Beperk tot Nederlandse gebeurtenissen in het editievenster. Laat buitenlandse voorbeelden, oude berichten zonder nieuwe feiten en lege rubrieken weg. Open met de belangrijkste beslissing voor Flip en Mats. Maximaal zes unieke ontwikkelingen, concurrenten eerst. Bundel bronnen over hetzelfde feit. Vermeld per bericht wie, waar, datum, wat aantoonbaar veranderde, status en klikbare bron. Vergelijk oud en nieuw uitsluitend bij bewijs. Benoem prijs per persoon of groep en sessieduur indien bekend. Verwar plannen, aanvragen, besluiten en openingen nooit. Leid geen bezetting af uit beschikbaarheid. Bespreek wellness alleen bij concrete gevolgen voor aanbod, prijs of partners. Gebruik relevante voorbeelden voor de padelpilot in Beverwijk of sauna aan natuurwater indien onderbouwd. Scheid feit en eigen inschatting. Sluit af met hoogstens drie uitvoerbare acties met partij en aanleiding, alleen echte deadlines. Bij weinig nieuws volstaat een korte mail. Geen claims over volledige marktdekking.
