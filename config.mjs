@@ -59,7 +59,7 @@ export const MARKET_QUERIES = {
   Spanje: `${WINDOW.es}, España (ciudades y costa, incluidas islas): nuevas aperturas, anuncios, permisos o pilotos de sauna comunitaria/pública, sauna pop-up, sauna móvil, sauna al aire libre, sauna de playa, sauna urbana, sesiones compartidas y reservas por sesión (drop-in), sauna social y baño frío. Prioridad: nuevos competidores comparables y proyectos en preparación; verificar acceso público por sesión frente a alquiler privado. También nuevos chiringuitos, beach clubs, bares/restaurantes costeros, puertos y proyectos de hostelería urbanos con espacio exterior apto para una sauna temporal. Buscar fuentes originales del operador, ayuntamientos, licencias y prensa local en español/catalán e inglés. Excluir spas de hotel, termas interiores y venta de equipos sin concepto outdoor drop-in independiente.`,
   Portugal: `${WINDOW.pt}, Portugal (cidades e litoral, incluindo ilhas): novas aberturas, anúncios, licenças ou projetos-piloto de sauna comunitária/pública, sauna pop-up, sauna móvel, sauna ao ar livre, sauna na praia, sauna urbana, sessões partilhadas com reserva por sessão (drop-in), sauna social e banho frio. Prioridade: novos concorrentes comparáveis e projetos em preparação; confirmar acesso público por sessão versus aluguer privado. Também novos bares/restaurantes de praia, beach clubs, marinas e projetos de restauração urbanos com espaço exterior adequado para sauna temporária. Preferir fontes originais dos operadores, câmaras municipais, licenciamentos e imprensa local em português e inglês. Excluir spas de hotel, termas interiores e venda de equipamentos sem conceito outdoor drop-in independente.`,
   Nederland: `${WINDOW.nl}, Nederland. Zoek lokaal en landelijk naar actuele ontwikkelingen voor eräSauna.`,
-  "België": `${WINDOW.nl}, Belgie (Vlaanderen, kust, Antwerpen, Gent, Brussel, Limburg): nieuwe strandbar OR strandpaviljoen OR horeca aan het water OR jachthaven OR recreatiedomein OR nieuwe zwemzone OR 'zwemmen toegestaan' OR openluchtzwemmen OR strandconcessie OR exploitant gezocht recreatie OR buitensauna aan het water. Prioriteer gemeente-, VMM- en regionale bronnen.`,
+  "België": `${WINDOW.nl}, uitsluitend België. Zoek primaire bronnen en lokale pers.`,
   Frankrijk: `${WINDOW.fr}, France (cotes, lacs, ports): nouvelle paillote OR nouveau restaurant/bar de plage OR guinguette au bord de l'eau OR nouveau port de plaisance OR base de loisirs OR 'baignade autorisee' OR nouvelle zone de baignade OR concession de plage OR appel a projets plage OR sauna exterieur/nordique au bord de l'eau OR bain froid. Prioriser sources locales, communes et prefectures.`,
   Duitsland: `${WINDOW.de}, Deutschland (NRW, Niedersachsen, Hamburg, Bremen, Berlin, Brandenburg, Schleswig-Holstein, Mecklenburg-Vorpommern): neue Strandbar OR Gastronomie am Wasser OR neuer Yachthafen/Marina OR neues Strandbad OR 'Baden wieder erlaubt' OR neue Badestelle OR Sauna am See/Hafen OR mobile Sauna am Wasser OR Betreiber gesucht Freizeit OR Ausschreibung Gastronomie Hafen. Bevorzuge kommunale und regionale Quellen.`,
 };
@@ -70,6 +70,12 @@ export const TRENDWATCH_QUERY = `${WINDOW.en}: UK community sauna OR seaside/bea
 // ontvanger. De hoofdmail (main) blijft ongewijzigd: eigen state/seen.json,
 // alleen Nederland. Partner-edities draaien geïsoleerd ernaast.
 export const PROFILES = {
+  be: {
+    markets:["België"],trendwatch:false,language:"Nederlands",memoryDir:"state/be",subdir:"be",
+    marketsLabel:"België",subject:"eräSauna België | Concurrenten, wellness en locaties",
+    promptFile:"EDITORIAL-BE.md",
+    focus:"Alleen België, inclusief Wallonië en Brussel. Ook stedelijke sauna, sport, erfgoed, drijvende sauna en vroege plannen zonder water toelaten. Zoek gedateerde veranderingen, concrete vergunningen, prijzen en lokale partners."
+  },
   iberia: {
     markets: ["Spanje", "Portugal"],
     trendwatch: false,
@@ -87,7 +93,7 @@ export const PROFILES = {
     memoryDir: "state", subdir: "", marketsLabel: "Nederland",
     subject: "eräSauna Nederland | Concurrenten, wellness en locaties",
     sectionKeys: ["signals","competitors","hubs","locations","partners","swimming","watchlist","actions"],
-    focus: "Alleen ontwikkelingen in Nederland met een aantoonbare verandering binnen het zoekvenster. Ook gedateerde prijswijzigingen, sluitingen, sport en herstel tellen mee. Geef directe aanbieders voorrang. Onderscheid gedeelde sessies, privéhuur en indirecte concurrentie. Zoek originele bronnen met datum, plaats, status en concrete cijfers. Geen algemene horeca of lifestyle.",
+    focus: "Ook indoor social sauna, kerken, schepen, crowdfunding en vroege plannen zonder natuurwater zijn relevant. Alleen ontwikkelingen in Nederland met een aantoonbare verandering binnen het zoekvenster. Ook gedateerde prijswijzigingen, sluitingen, sport en herstel tellen mee. Geef directe aanbieders voorrang. Onderscheid gedeelde sessies, privéhuur en indirecte concurrentie. Zoek originele bronnen met datum, plaats, status en concrete cijfers. Geen algemene horeca of lifestyle.",
   },
   fr: {
     markets: ["Frankrijk"],
