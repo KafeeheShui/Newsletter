@@ -1,0 +1,29 @@
+{
+  "checked": 6,
+  "missed": [
+    {
+      "title": "Mandala Sagres: Community Sauna & Cold Plunge Sessions",
+      "url": "https://mandalasagres.com/wp-content/uploads/2026/07/Community-Sweat-scaled.jpg",
+      "source": "Mandala Sagres",
+      "snippet": "Local de bem-estar em Sagres com sessões de sauna comunitária e banhos frios (drop-in) em 'Recovery Garden', aberto ao público com reserva por sessão.",
+      "date": "2026-07-01",
+      "country": "PT",
+      "market": "Portugal",
+      "_filter": "Dubbel van 14.",
+      "_audit": "Mandala Sagres betreft een publiek toegankelijke community sauna en cold plunge (drop-in per sessie) in de outdoor 'Recovery Garden' in Sagres (Portugal), wat exact binnen de kernevaluatie en hoogste prioriteit valt.",
+      "block": "Mandala Sagres: Community Sauna & Cold Plunge Sessions\nLocal de bem-estar em Sagres com sessões de sauna comunitária e banhos frios (drop-in) em 'Recovery Garden', aberto ao público com reserva por sessão."
+    },
+    {
+      "title": "Noah Surf House: Sauna & Cold Plunge Drop-in",
+      "url": "https://www.therma.pt/listings/noah-surf-house-sauna-plunge",
+      "source": "Therma",
+      "snippet": "Surf lodge em Santa Cruz (Torres Vedras) disponibiliza sauna de barril e banho frio a não-hóspedes através de sessões drop-in diárias.",
+      "date": "2026-05-15",
+      "country": "PT",
+      "market": "Portugal",
+      "_filter": "Dubbel van 13.",
+      "_audit": "Directe drop-in outdoor sauna (barrel sauna + cold plunge) toegankelijk voor niet-gasten aan de Portugese kust (Santa Cruz), wat exact binnen de hoogste prioriteit valt.",
+      "block": "Editiefocus (leidend)"
+    }
+  ]
+}

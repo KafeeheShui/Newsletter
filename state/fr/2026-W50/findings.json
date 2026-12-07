@@ -1,0 +1,53 @@
+[
+  {
+    "relevant": true,
+    "block": "locations",
+    "title": "Enquête publique : renouvellement de concession des plages naturelles de Frontignan",
+    "summary": "In het Franse departement Hérault is een openbaar onderzoek gestart voor de hernieuwing van de strandconcessies van Frontignan voor de periode 2027-2036. Dit biedt mogelijkheden voor locaties en exploitatievergunningen aan het strand.",
+    "score": 72,
+    "action": "Volg de uitkomst van het openbaar onderzoek en de komende kaveluitschrijvingen voor strandconcessies in Frontignan op.",
+    "country": "FR",
+    "date": "2026-12-11",
+    "place": "Frontignan",
+    "priority": "B",
+    "status": "tender",
+    "type": "strandconcessie",
+    "why": "Vernieuwing van Franse strandconcessies biedt een kans om standplaatsen te verwerven voor tijdelijke of verplaatsbare outdoor sauna's aan de kust.",
+    "source": "https://www.herault.gouv.fr/Publications/Consultation-du-public/ENQUETES-PUBLIQUES",
+    "update": false
+  },
+  {
+    "relevant": true,
+    "block": "locations",
+    "title": "Ouverture d'une nouvelle paillote à Sedan près des étangs",
+    "summary": "In mei 2026 opent een nieuwe zomerse paillote bij de vijvers van Sedan. Dit biedt kansen voor een outdoor drop-in saunalocatie aan het water.",
+    "score": 72,
+    "action": "Contact opnemen met de exploitant of gemeente Sedan voor mogelijkheden rond saunaplaatsing bij het recreatiewater.",
+    "country": "FR",
+    "date": "2026-04-27",
+    "place": "Sedan",
+    "priority": "B",
+    "status": "aangekondigd",
+    "type": "outdoor locatie / horeca",
+    "why": "Concrete nieuwe ontwikkeling vanaf voorjaar 2026 aan een recreatievijver in Frankrijk, wat past bij het outdoor drop-in saunaconcept.",
+    "source": "https://ardennesactus.fr/actualite/alerte-spot-ensoleille-une-paillote-va-ouvrir-pour-la-saison-estivale",
+    "update": false
+  },
+  {
+    "relevant": true,
+    "block": "locations",
+    "title": "Lancement des travaux de modernisation des ports de Toulon",
+    "summary": "Start van de eerste fase van een moderniseringsprogramma van 80 miljoen euro voor 10 jachthavens in de rede van Toulon.",
+    "score": 65,
+    "action": "Onderzoek kansen voor het plaatsen van een verplaatsbare outdoor sauna bij de vernieuwde jachthavens in Toulon.",
+    "country": "FR",
+    "date": "2026-06-30",
+    "place": "Toulon",
+    "priority": "B",
+    "status": "in aanbouw",
+    "type": "jachthaven herontwikkeling",
+    "why": "Grootschalige modernisering van jachthavens biedt potentieel geschikte locaties aan het water voor outdoor drop-in saunas.",
+    "source": "https://tpm-agglo.fr/",
+    "update": false
+  }
+]

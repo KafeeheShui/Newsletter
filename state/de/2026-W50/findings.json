@@ -1,0 +1,53 @@
+[
+  {
+    "relevant": true,
+    "block": "competitors",
+    "title": "Diese Sauna schwimmt auf der Elbe in Hamburg – Preise und Buchung",
+    "summary": "De voormalige veerboot 'Martha' is omgebouwd tot een drijvende outdoor sauna en is sinds begin oktober 2026 te boeken aan de Elbe in Hamburg.",
+    "score": 75,
+    "action": "Monitoren als concurrentie- en marktontwikkeling voor een uniek drijvend saunaconcept in Duitsland.",
+    "country": "DE",
+    "date": "2026-11-14",
+    "place": "Hamburg",
+    "priority": "B",
+    "status": "geopend",
+    "type": "Drijvende sauna",
+    "why": "Concrete opening/ingebruikname van een drijvende sauna aan de Elbe in Hamburg in oktober 2026.",
+    "source": "https://www.hamburg-magazin.de/artikel/schwimmende-sauna-martha-hamburg",
+    "update": false
+  },
+  {
+    "relevant": true,
+    "block": "locations",
+    "title": "Ausschreibung der Pacht und des Betriebs mit Imbissversorgung der Marina Karnin",
+    "summary": "De stad Usedom heeft een aanbesteding uitgeschreven voor de pacht en exploitatie van Marina Karnin met een indientermijn tot 31 augustus 2026 voor verpachting vanaf 2027.",
+    "score": 70,
+    "action": "Tenderdocumenten analyseren op mogelijkheden voor plaatsing van mobiele sauna-units bij de jachthaven.",
+    "country": "DE",
+    "date": "2026-03-16",
+    "place": "Karnin (Usedom)",
+    "priority": "B",
+    "status": "tender",
+    "type": "Jachthaven",
+    "why": "Concrete aanbesteding voor een watersportlocatie aan het water in Duitsland.",
+    "source": "https://www.nexxt-change.org/DE/Suche/Angebote/Angebotsdetails/index.html?id=162637",
+    "update": true
+  },
+  {
+    "relevant": true,
+    "block": "locations",
+    "title": "Gastronomie, Saunaboote & Panoramablick: Das ist Hamburgs Alster-Plan für neues Naturbad",
+    "summary": "Hamburg concretiseert de plannen voor een nieuw natuurzwembad aan het Schwanenwik (Außenalster), inclusief horeca en de haalbaarheid van drijvende saunaboten.",
+    "score": 85,
+    "action": "Volg de uitwerking van de plannen aan de Außenalster in Hamburg voor mogelijke plaatsing of samenwerking rondom outdoor saunafaciliteiten.",
+    "country": "DE",
+    "date": "2026-05-21",
+    "place": "Hamburg",
+    "priority": "A",
+    "status": "voorstel",
+    "type": "Natuurzwembad / Saunaboot",
+    "why": "Locatie aan de Außenalster in Hamburg met plannen voor saunaboten biedt sterke kansen voor een outdoor drop-in saunaconcept in Duitsland.",
+    "source": "https://www.youtube.com/watch?v=kYv9qQy6y2w",
+    "update": true
+  }
+]

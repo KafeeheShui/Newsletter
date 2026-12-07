@@ -443,6 +443,42 @@
       ],
       "firstSeen": "2026-W48",
       "lastSeen": "2026-W48"
+    },
+    {
+      "key": "enquete-publique-renouvellement-de-concession-des-plages-naturelles-de-frontigna",
+      "title": "Enquête publique : renouvellement de concession des plages naturelles de Frontignan",
+      "place": "Frontignan",
+      "country": "FR",
+      "status": "tender",
+      "urls": [
+        "https://www.herault.gouv.fr/Publications/Consultation-du-public/ENQUETES-PUBLIQUES"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "ouverture-d-une-nouvelle-paillote-a-sedan-pres-des-etangs-sedan-fr",
+      "title": "Ouverture d'une nouvelle paillote à Sedan près des étangs",
+      "place": "Sedan",
+      "country": "FR",
+      "status": "aangekondigd",
+      "urls": [
+        "https://ardennesactus.fr/actualite/alerte-spot-ensoleille-une-paillote-va-ouvrir-pour-la-saison-estivale"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "lancement-des-travaux-de-modernisation-des-ports-de-toulon-toulon-fr",
+      "title": "Lancement des travaux de modernisation des ports de Toulon",
+      "place": "Toulon",
+      "country": "FR",
+      "status": "in aanbouw",
+      "urls": [
+        "https://tpm-agglo.fr/"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
     }
   ]
 }

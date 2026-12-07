@@ -1,0 +1,64 @@
+{
+  "developments": [
+    {
+      "key": "langerei-zwemmers-breiden-activiteiten-uit-brugge-be",
+      "title": "Langerei Zwemmers breiden activiteiten uit",
+      "place": "Brugge",
+      "country": "BE",
+      "status": "aangekondigd",
+      "urls": [
+        "https://www.kw.be/"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "brussel-krijgt-een-zwembad-in-de-open-lucht-op-het-dak-van-een-gebouw-anderlecht",
+      "title": "Brussel krijgt een zwembad in de open lucht, op het dak van een gebouw",
+      "place": "Anderlecht",
+      "country": "BE",
+      "status": "aangekondigd",
+      "urls": [
+        "https://www.bruzz.be/actua/sport/brussel-krijgt-een-zwembad-in-de-open-lucht-op-het-dak-van-een-gebouw-2026-09-07"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "koti-sauna-nomadische-saunabeleving-in-brussel-brussel-be",
+      "title": "Koti Sauna: nomadische saunabeleving in Brussel",
+      "place": "Brussel",
+      "country": "BE",
+      "status": "aangekondigd",
+      "urls": [
+        "https://growfunding.be/en/projects/koti-sauna"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "hotspot-social-sauna-cold-plunge-brussel-be",
+      "title": "HOTSPOT — Social Sauna & Cold Plunge",
+      "place": "Brussel",
+      "country": "BE",
+      "status": "aangekondigd",
+      "urls": [
+        "https://hotspot.brussels/"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "bonsai-gym-social-wellness-club-in-woluwe-saint-pierre-brussel-woluwe-saint-pier",
+      "title": "Bonsai Gym & Social Wellness Club in Woluwe-Saint-Pierre (Brussel)",
+      "place": "Woluwe-Saint-Pierre",
+      "country": "BE",
+      "status": "geopend",
+      "urls": [
+        "https://bonsai.brussels/"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    }
+  ]
+}

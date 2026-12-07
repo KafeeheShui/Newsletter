@@ -1,0 +1,414 @@
+{
+  "month": "2026-12",
+  "total_usd": 0.32482668000000003,
+  "calls": [
+    {
+      "label": "collect:Nederland#1",
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 582,
+      "output_tokens": 819,
+      "web_searches": 0,
+      "usd": 0.0007
+    },
+    {
+      "label": "collect:Nederland#2",
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 564,
+      "output_tokens": 551,
+      "web_searches": 0,
+      "usd": 0.0005
+    },
+    {
+      "label": "collect:Nederland#3",
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 566,
+      "output_tokens": 1168,
+      "web_searches": 0,
+      "usd": 0.0009
+    },
+    {
+      "label": "collect:Nederland#4",
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 576,
+      "output_tokens": 805,
+      "web_searches": 0,
+      "usd": 0.0007
+    },
+    {
+      "label": "collect:Nederland#5",
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 588,
+      "output_tokens": 697,
+      "web_searches": 0,
+      "usd": 0.0006
+    },
+    {
+      "label": "funding:Nederland",
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 412,
+      "output_tokens": 187,
+      "web_searches": 0,
+      "usd": 0.0002
+    },
+    {
+      "label": "funding:Nederland",
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 421,
+      "output_tokens": 717,
+      "web_searches": 0,
+      "usd": 0.0006
+    },
+    {
+      "label": "filter",
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7455,
+      "output_tokens": 2196,
+      "web_searches": 0,
+      "usd": 0.0026
+    },
+    {
+      "label": "dedup",
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7622,
+      "output_tokens": 614,
+      "web_searches": 0,
+      "usd": 0.0015
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 659,
+      "output_tokens": 156,
+      "web_searches": 0,
+      "usd": 0.0022
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 704,
+      "output_tokens": 236,
+      "web_searches": 0,
+      "usd": 0.0028
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 2021,
+      "output_tokens": 200,
+      "web_searches": 0,
+      "usd": 0.0045
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1146,
+      "output_tokens": 202,
+      "web_searches": 0,
+      "usd": 0.0032
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 665,
+      "output_tokens": 167,
+      "web_searches": 0,
+      "usd": 0.0022
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 907,
+      "output_tokens": 119,
+      "web_searches": 0,
+      "usd": 0.0023
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 2440,
+      "output_tokens": 223,
+      "web_searches": 0,
+      "usd": 0.0053
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 2608,
+      "output_tokens": 173,
+      "web_searches": 0,
+      "usd": 0.0052
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1733,
+      "output_tokens": 120,
+      "web_searches": 0,
+      "usd": 0.0035
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1707,
+      "output_tokens": 145,
+      "web_searches": 0,
+      "usd": 0.0036
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 702,
+      "output_tokens": 186,
+      "web_searches": 0,
+      "usd": 0.0024
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 679,
+      "output_tokens": 179,
+      "web_searches": 0,
+      "usd": 0.0024
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 672,
+      "output_tokens": 195,
+      "web_searches": 0,
+      "usd": 0.0025
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1808,
+      "output_tokens": 258,
+      "web_searches": 0,
+      "usd": 0.0046
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 2368,
+      "output_tokens": 200,
+      "web_searches": 0,
+      "usd": 0.0051
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1806,
+      "output_tokens": 215,
+      "web_searches": 0,
+      "usd": 0.0043
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1514,
+      "output_tokens": 243,
+      "web_searches": 0,
+      "usd": 0.0041
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 2294,
+      "output_tokens": 112,
+      "web_searches": 0,
+      "usd": 0.0043
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1254,
+      "output_tokens": 143,
+      "web_searches": 0,
+      "usd": 0.003
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 5376,
+      "output_tokens": 222,
+      "web_searches": 0,
+      "usd": 0.0097
+    },
+    {
+      "label": "read",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 673,
+      "output_tokens": 106,
+      "web_searches": 0,
+      "usd": 0.0018
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1717,
+      "output_tokens": 70,
+      "web_searches": 0,
+      "usd": 0.0031
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1707,
+      "output_tokens": 84,
+      "web_searches": 0,
+      "usd": 0.0032
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1583,
+      "output_tokens": 132,
+      "web_searches": 0,
+      "usd": 0.0034
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1770,
+      "output_tokens": 69,
+      "web_searches": 0,
+      "usd": 0.0032
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1743,
+      "output_tokens": 38,
+      "web_searches": 0,
+      "usd": 0.0029
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1706,
+      "output_tokens": 111,
+      "web_searches": 0,
+      "usd": 0.0034
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1702,
+      "output_tokens": 78,
+      "web_searches": 0,
+      "usd": 0.0031
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1758,
+      "output_tokens": 54,
+      "web_searches": 0,
+      "usd": 0.003
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1716,
+      "output_tokens": 49,
+      "web_searches": 0,
+      "usd": 0.0029
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1669,
+      "output_tokens": 79,
+      "web_searches": 0,
+      "usd": 0.0031
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1596,
+      "output_tokens": 45,
+      "web_searches": 0,
+      "usd": 0.0027
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1562,
+      "output_tokens": 54,
+      "web_searches": 0,
+      "usd": 0.0027
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1608,
+      "output_tokens": 53,
+      "web_searches": 0,
+      "usd": 0.0028
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1544,
+      "output_tokens": 68,
+      "web_searches": 0,
+      "usd": 0.0028
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1573,
+      "output_tokens": 58,
+      "web_searches": 0,
+      "usd": 0.0028
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1638,
+      "output_tokens": 45,
+      "web_searches": 0,
+      "usd": 0.0028
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1605,
+      "output_tokens": 55,
+      "web_searches": 0,
+      "usd": 0.0028
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1544,
+      "output_tokens": 70,
+      "web_searches": 0,
+      "usd": 0.0028
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 1547,
+      "output_tokens": 125,
+      "web_searches": 0,
+      "usd": 0.0033
+    },
+    {
+      "label": "audit",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 447,
+      "output_tokens": 104,
+      "web_searches": 0,
+      "usd": 0.0015
+    },
+    {
+      "label": "editorial",
+      "model": "claude-opus-4-8",
+      "input_tokens": 8206,
+      "output_tokens": 5521,
+      "web_searches": 0,
+      "usd": 0.1791
+    }
+  ]
+}

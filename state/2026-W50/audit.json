@@ -1,0 +1,29 @@
+{
+  "checked": 20,
+  "missed": [
+    {
+      "title": "Sweet Lake Wellness opent in Zoetermeer",
+      "url": "https://www.zoetermeeractief.nl/nieuws/33924-sweet-lake-wellness-het-wachten-waard",
+      "source": "Zoetermeer Actief",
+      "snippet": "Nieuw wellnessresort geopend in april 2026, met 14 unieke sauna's, waaronder een Koi-karper sauna en een boom-sauna.",
+      "date": "2026-04-01",
+      "country": "NL",
+      "market": "Nederland",
+      "_filter": "Duplicaat opening Sweet Lake Wellness",
+      "_audit": "Het betreft een concrete opening van een nieuw groot wellnessresort met sauna's in Nederland (Zoetermeer, april 2026), wat een relevante markt- en concurrentieontwikkeling is.",
+      "block": "Sweet Lake Wellness opent in Zoetermeer (april 2026). Nieuw wellnessresort met 14 unieke sauna's."
+    },
+    {
+      "title": "Crowdfunding voor 'Holy': Sauna en café in voormalige kerk Amsterdam-Noord",
+      "url": "https://pretwerk.nl/",
+      "source": "Pretwerk.nl",
+      "snippet": "Project 'Holy' haalde via crowdfunding €82.700 op (doel: €75.000) voor de transformatie van een voormalige kerk aan de Kometensingel naar een sauna- en horecaconcept. Opening café gepland voor eind 2026, sauna begin 2027.",
+      "date": "2026-11-26",
+      "country": "NL",
+      "market": "Nederland",
+      "_filter": "Update/cijfers crowdfunding kerk-sauna",
+      "_audit": "Crowdfunding en transformatie van een voormalige kerk naar een sauna in Amsterdam-Noord is een relevant vroeg project/social sauna lead volgens de richtlijnen.",
+      "block": "Project 'Holy' haalde via crowdfunding €82.700 op (doel: €75.000) voor de transformatie van een voormalige kerk aan de Kometensingel naar een sauna- en horecaconcept. Opening café gepland voor eind 2026, sauna begin 2027."
+    }
+  ]
+}

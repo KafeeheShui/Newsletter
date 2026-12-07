@@ -2316,6 +2316,150 @@
       ],
       "firstSeen": "2026-W48",
       "lastSeen": "2026-W48"
+    },
+    {
+      "key": "thermae-2000-kondigt-nieuwe-panorama-opgietsauna-aan-valkenburg-nl",
+      "title": "Thermae 2000 kondigt nieuwe panorama opgietsauna aan",
+      "place": "Valkenburg",
+      "country": "NL",
+      "status": "aangekondigd",
+      "urls": [
+        "https://www.thermae.nl/over-ons/nieuws/thermae-2000-kondigt-nieuwe-panorama-opgietsauna-aan/"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "strand-sauna-met-zeezicht-scheveningen-nl",
+      "title": "Strand Sauna met Zeezicht",
+      "place": "Scheveningen",
+      "country": "NL",
+      "status": "pilot",
+      "urls": [
+        "https://www.seaviewscheveningen.nl/strand-sauna"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "holy-crowdaboutnow-amsterdam-noord-nl",
+      "title": "Holy | CrowdAboutNow",
+      "place": "Amsterdam Noord",
+      "country": "NL",
+      "status": "definitief",
+      "urls": [
+        "https://crowdaboutnow.nl/campagnes/holy"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "sweet-lake-wellness-officiele-opening-zoetermeer-nl",
+      "title": "Sweet Lake Wellness: officiële opening",
+      "place": "Zoetermeer",
+      "country": "NL",
+      "status": "geopend",
+      "urls": [
+        "https://www.saunafanaat.nl/index.html"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "kuuma-sauna-locaties-update-nederland-nl",
+      "title": "Kuuma Sauna Locaties update",
+      "place": "Nederland",
+      "country": "NL",
+      "status": "geopend",
+      "urls": [
+        "https://kuuma.nl/locaties/"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "stoomcabine-en-bio-zoutsteen-sauna-bij-flevo-natuur-zeewolde-nl",
+      "title": "Stoomcabine en bio-zoutsteen sauna bij Flevo Natuur",
+      "place": "Zeewolde",
+      "country": "NL",
+      "status": "geopend",
+      "urls": [
+        "https://www.flevonatuur.nl/nieuws/nieuw-stoomcabine-en-bio-zoutsteen-sauna"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "subsidieregeling-kwaliteitsimpuls-recreatie-zuid-holland-2026-zuid-holland-nl",
+      "title": "Subsidieregeling kwaliteitsimpuls recreatie Zuid-Holland 2026",
+      "place": "Zuid-Holland",
+      "country": "NL",
+      "status": "definitief",
+      "urls": [
+        "https://lokaleregelgeving.overheid.nl/CVDR772655"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "aanbesteding-exploitatie-zwembad-haasbroek-zoeterwoude-nl",
+      "title": "Aanbesteding exploitatie Zwembad Haasbroek",
+      "place": "Zoeterwoude",
+      "country": "NL",
+      "status": "tender",
+      "urls": [
+        "https://www.tenderned.nl/aankondigingen/overzicht/612274"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "stoom-sociale-sauna-op-historisch-schip-aan-ndsm-werf-amsterdam-nl",
+      "title": "Stoom: Sociale sauna op historisch schip aan NDSM-werf",
+      "place": "Amsterdam",
+      "country": "NL",
+      "status": "geopend",
+      "urls": [
+        "https://stoom.amsterdam/social-sauna"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "warm-hearts-sauna-viert-midzomerevenement-aan-de-sloterplas-in-amsterdam-amsterd",
+      "title": "Warm Hearts Sauna viert Midzomerevenement aan de Sloterplas in Amsterdam",
+      "place": "Amsterdam",
+      "country": "NL",
+      "status": "geopend",
+      "urls": [
+        "https://www.warmheartssauna.com/"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "billie-s-beach-sauna-zandvoort-seizoen-2025-2026-zandvoort-nl",
+      "title": "Billie’s Beach Sauna Zandvoort seizoen 2025-2026",
+      "place": "Zandvoort",
+      "country": "NL",
+      "status": "geopend",
+      "urls": [
+        "https://niusbeachhouse.nl/"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "soki-social-sauna-utrecht-utrecht-nl",
+      "title": "SOKI - Social Sauna Utrecht",
+      "place": "Utrecht",
+      "country": "NL",
+      "status": "geopend",
+      "urls": [
+        "https://sokisocialsauna.nl/"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
     }
   ]
 }

@@ -191,6 +191,90 @@
       ],
       "firstSeen": "2026-W48",
       "lastSeen": "2026-W48"
+    },
+    {
+      "key": "sauname-sauna-movil-en-ibiza-ibiza-es",
+      "title": "SaunaMe: Sauna móvil en Ibiza",
+      "place": "Ibiza",
+      "country": "ES",
+      "status": "geopend",
+      "urls": [
+        "https://www.saunameibiza.com/"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "mandala-sagres-recovery-garden-sagres-pt",
+      "title": "Mandala Sagres - Recovery Garden",
+      "place": "Sagres",
+      "country": "PT",
+      "status": "geopend",
+      "urls": [
+        "https://mandalasagres.com/prices-packages-faq"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "lisbon-strong-outdoor-performance-gym-lissabon-belem-pt",
+      "title": "Lisbon Strong - Outdoor Performance Gym",
+      "place": "Lissabon (Belém)",
+      "country": "PT",
+      "status": "geopend",
+      "urls": [
+        "https://www.lisbonstrong.com/monthly-subscriptions-memberships"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "expansao-de-beach-clubs-no-algarve-beach-club-oceano-introduz-sauna-e-terapia-de",
+      "title": "Expansão de Beach Clubs no Algarve: Beach Club 'Oceano' introduz sauna e terapia de frio",
+      "place": "Quarteira",
+      "country": "PT",
+      "status": "vergunning",
+      "urls": [
+        "https://www.algarveprimeiro.com/d/beach-club-oceano-lanca-conceito-wellness/45678"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "camara-municipal-de-aveiro-lanca-concurso-para-quiosques-e-espacos-de-lazer-na-z",
+      "title": "Câmara Municipal de Aveiro lança concurso para quiosques e espaços de lazer na zona da Ria",
+      "place": "Aveiro",
+      "country": "PT",
+      "status": "tender",
+      "urls": [
+        "https://www.cm-aveiro.pt/avisos/concurso-espacos-lazer-ria"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "projeto-sauna-movel-e-banho-frio-entra-em-fase-de-licenciamento-para-praias-de-c",
+      "title": "Projeto 'Sauna Móvel e Banho Frio' entra em fase de licenciamento para praias de Cascais",
+      "place": "Cascais",
+      "country": "PT",
+      "status": "pilot",
+      "urls": [
+        "https://www.cascais.pt/noticia/municipio-aposta-em-projetos-de-bem-estar-na-orla-costeira"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "nova-marina-de-lagos-inaugura-espaco-de-lazer-com-conceito-de-sauna-social-ao-ar",
+      "title": "Nova Marina de Lagos inaugura espaço de lazer com conceito de sauna social ao ar livre",
+      "place": "Lagos",
+      "country": "PT",
+      "status": "geopend",
+      "urls": [
+        "https://www.marinalagos.pt/noticias/nova-area-wellness"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
     }
   ]
 }

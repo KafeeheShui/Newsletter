@@ -235,10 +235,35 @@
       "country": "DE",
       "status": "tender",
       "urls": [
-        "https://www.nexxt-change.org/DE/Suche/Angebote/Detail/index.html?id=208168"
+        "https://www.nexxt-change.org/DE/Suche/Angebote/Detail/index.html?id=208168",
+        "https://www.nexxt-change.org/DE/Suche/Angebote/Angebotsdetails/index.html?id=162637"
       ],
       "firstSeen": "2026-W48",
-      "lastSeen": "2026-W48"
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "diese-sauna-schwimmt-auf-der-elbe-in-hamburg-preise-und-buchung-hamburg-de",
+      "title": "Diese Sauna schwimmt auf der Elbe in Hamburg – Preise und Buchung",
+      "place": "Hamburg",
+      "country": "DE",
+      "status": "geopend",
+      "urls": [
+        "https://www.hamburg-magazin.de/artikel/schwimmende-sauna-martha-hamburg"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
+    },
+    {
+      "key": "gastronomie-saunaboote-panoramablick-das-ist-hamburgs-alster-plan-fur-neues-natu",
+      "title": "Gastronomie, Saunaboote & Panoramablick: Das ist Hamburgs Alster-Plan für neues Naturbad",
+      "place": "Hamburg",
+      "country": "DE",
+      "status": "voorstel",
+      "urls": [
+        "https://www.youtube.com/watch?v=kYv9qQy6y2w"
+      ],
+      "firstSeen": "2026-W50",
+      "lastSeen": "2026-W50"
     }
   ]
 }
