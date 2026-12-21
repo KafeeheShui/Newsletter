@@ -1,7 +1,7 @@
 {
   "pages": {
     "https://thesaunaclub.nl/": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "The Sauna Club - Recover while connecting.",
         "Ga naar de inhoud",
@@ -82,7 +82,7 @@
       ]
     },
     "https://thesaunaclub.nl/locaties/": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Locaties - The Sauna Club",
         "Ga naar de inhoud",
@@ -136,7 +136,7 @@
       ]
     },
     "https://thesaunaclub.nl/reserveren/": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Reserveren - The Sauna Club",
         "Ga naar de inhoud",
@@ -155,6 +155,7 @@
         "Contact opnemen",
         "Boek een losse saunasessie",
         "Boek een privésessie",
+        "Opgieting sessie",
         "Waar moeten we onze volgende sauna club openen?",
         "We groeien, en dat doen we graag samen met jou. Laat weten in welke stad jij binnenkort graag zou willen ontspannen bij The Sauna Club. Misschien opent onze volgende locatie wel dankzij jouw suggestie.",
         "Stuur een locatie in",
@@ -188,7 +189,7 @@
       ]
     },
     "https://www.badhus-amsterdam.nl/": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Badhus: Amsterdam Sauna &amp; Cold Plunge Experience",
         "badhus NDSM - coming January 2027! A beautiful new home in Noord is on its way. More details to come soon!",
@@ -265,6 +266,7 @@
         "A new favorite weekly activity in Noord- what a beautiful spot to unwind. Two saunas, a fireplace, and a restaurant next door to enjoy some sun at- can’t recommend enough for a solo session, or with friends :)",
         "Kalpita Patel",
         "Based on 300+ reviews",
+        "NDSM",
         "Our Home Base",
         "A large social space with flexible drop-in hours, daily Saunagus sessions, and venue rental for bigger groups. For something more intimate, our private barrel sauna at Café de Ceuvel is the move: rustic, secluded, and perfect for a date night.",
         "Book Now →",
@@ -351,14 +353,14 @@
         "+31 6 29 13 61 28",
         "E-mail:",
         "Drop by",
-        "Papaverhoek 31, 1032 JZ Amsterdam",
-        "Monday &amp; Tuesday - CLOSED ‍ ‍ Wednesday – Friday 16:00 – 21:30",
-        "Saturday &amp; Sunday 11:00 - 21:30",
+        "NDSM (Open January 1, 2027)",
+        "Ms. van Riemsdijkweg 57, 1033 RC Amsterdam",
+        "Monday – Friday 16:00 – 21:30",
         "Book now"
       ]
     },
     "https://www.badhus-amsterdam.nl/noord": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Sauna Amsterdam Noord &mdash; BADHUS",
         "badhus NDSM - coming January 2027! A beautiful new home in Noord is on its way. More details to come soon!",
@@ -419,11 +421,12 @@
         "Join The Club &#8594;",
         "Social Membership",
         "Two credits a month &#8212; use them yourself or bring a friend.",
-        "Find Badhus Noord",
-        "Papaverhoek 31, 1032 JZ Amsterdam",
+        "Find Badhus NDSM",
+        "NDSM",
+        "Ms. van Riemsdijkweg 57, 1033 RC Amsterdam,",
         "Hours:",
-        "Wednesday – Friday 16:00 – 21:30",
-        "Saturday &amp; Sunday 11:00 - 21:30",
+        "Monday – Friday 16:00 – 21:30",
+        "Saturday &amp; Sunday 10:00 - 21:30",
         "Phone:",
         "+316",
         "29136128",
@@ -436,7 +439,7 @@
       ]
     },
     "https://badhuisdacosta.nl/": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Home",
         "- Badhuis da costa",
@@ -458,11 +461,6 @@
         "Aanmelden voor nieuwsbrief",
         "Een no-nonsense badhuis en sauna met een rijke geschiedenis aan de Da Costakade in Amsterdam",
         "Badhuis en Sauna Da Costa is het enige badhuis in Nederland dat nog echt in gebruik is. En het wordt gerund door vrijwilligers. Onze deuren staan open voor alle Amsterdammers die zelf geen eigen douche of bad hebben. Daarnaast kun je bij ons niet alleen terecht voor een eenvoudige, maar goede sauna en ontspannende massages, maar ook voor een warme,",
-        "☀️ Zomersluiting",
-        "Van maandag 27 juli t/m zondag 16 augustus zijn wij gesloten ivm onze zomervakantie.",
-        "Vanaf maandag 17 augustus staan we weer helemaal voor je klaar!",
-        "We wensen al onze bezoekers een hele fijne zomer en zien je graag daarna weer terug.",
-        "— Het team van Da Costa",
         "Het Badhuis",
         "“Een kopje koffie, een praatje ...gezellig",
         "Badhuis Da Costa is een begrip in Amsterdam-West. Sinds 1903 douchen mensen op de Da Costakade 200. Het is het enige badhuis in ons land dat nog echt in gebruik is. Voor Amsterdammers die geen douche tot hun beschikking hebben.",
@@ -590,7 +588,7 @@
       ]
     },
     "https://stoom.amsterdam/nl": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Sauna in Amsterdam op een schip uit 1911 · Stoom",
         "Social Sauna",
@@ -660,12 +658,12 @@
         "Voorkeursdatum",
         "Vraag een offerte aan",
         "Op de agenda",
-        "do 17 dec, 19:00 Sound Journey &amp; Sauna with de Gongluider van Amsterdam at Stoom.",
-        "Tickets → : Sound Journey &amp; Sauna with de Gongluider van Amsterdam at Stoom.",
         "zo 27 dec, 17:15 Immersive Brain Meditation &amp; Sauna with Ivar from Breathwork.Amsterdam at Stoom",
         "Tickets → : Immersive Brain Meditation &amp; Sauna with Ivar from Breathwork.Amsterdam at Stoom",
         "zo 03 jan, 10:45 New Year’s Resolution Day 2.0 – The Balance Method x Stoom",
         "Tickets → : New Year’s Resolution Day 2.0 – The Balance Method x Stoom",
+        "za 23 jan, 20:00 Stoom Goes Deeper with Joep Mencke.",
+        "Tickets → : Stoom Goes Deeper with Joep Mencke.",
         "CAPTAINS TABLE",
         "Voor wie vaak komt",
         "Ledenprijs, makkelijker boeken en je hoort als eerste over events.",
@@ -684,11 +682,13 @@
         "HIER VIND JE ONS",
         "Stoom, aan boord van Kapitein Anna",
         "NDSM-Pier 6, 1033 RE Amsterdam",
+        "Elke dag open vanaf 10:00, in het weekend vanaf 11:00.",
+        "Een sessie van 90 minuten kost €20 doordeweeks en €25 in het weekend. Een drop-in van 60 minuten kost €12,50.",
         "Bekijk op Google Maps"
       ]
     },
     "https://stoom.amsterdam/social-sauna": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Social sauna and Aufguss rituals in Amsterdam · Stoom",
         "Social Sauna",
@@ -709,22 +709,28 @@
         "Schedule Membership",
         "Log in",
         "‹ This week ›",
-        "Session All sessions Aufguss Sauna Ritual Calming Sauna Session Drop-in Social Sauna 60 mins (Off-Peak) Saturday Morning Sauna Session Silent Sauna - A Moment of Stillness Social Sauna Sound Journey &amp; Sauna with de Gongluider van Amsterdam at Stoom Stoom Recovery Stoom goes deeper Stretch, Steam and Surrender Sunday Slow Down Sauna Session",
-        "MON 14 TUE 15 WED 16 THU 17 FRI 18 SAT 19 SUN 20",
+        "Session All sessions Aufguss Sauna Ritual Calming Sauna Session Drop-in Social Sauna 60 mins (Off-Peak) Immersive Brain Meditation &amp; Sauna with Ivar from Breathwork.Amsterdam at Stoom Saturday Morning Sauna Session Silent Sauna - A Moment of Stillness Social Sauna Stoom Recovery Stretch, Steam and Surrender Sunday Slow Down Sauna Session",
+        "MON 21 TUE 22 WED 23 THU 24 FRI 25 SAT 26 SUN 27",
         "10:00 • 1h",
         "Drop-in Social Sauna 60 mins (Off-Peak)",
         "Sauna · 1 credit or €12.50",
-        "More info &amp; book session",
+        "Bookings closed",
         "11:00 • 1h",
         "12:00 • 1h",
-        "12:30 • 1h",
         "13:00 • 1h",
         "14:00 • 1h",
         "15:00 • 1h",
+        "More info &amp; book session",
         "16:00 • 1h",
         "17:00 • 1h 30m",
+        "Silent Sauna - A Moment of Stillness",
         "Sauna · 1 credit or €20",
+        "Cancelled",
         "18:30 • 1h 30m",
+        "20:00 • 1h 30m",
+        "20:15 • 1h 30m",
+        "Aufguss Sauna Ritual",
+        "Francesca Suarez · Sauna · 2 credits or €25",
         "Two Saunas",
         "Immersive Onyx Sauna",
         "The large sauna, for up to 35 people. The IJ lies behind the glass, grey and wide, on every side.",
@@ -787,6 +793,8 @@
         "Take the free GVB ferry from Amsterdam Central Station to NDSM. The crossing takes about fifteen minutes. Stoom is right next to the ferry landing, at NDSM-Pier 6, 1033 RE Amsterdam.",
         "Route to Stoom",
         "Read more",
+        "Amsterdam :",
+        "Sauna in Amsterdam",
         "Location :",
         "Sauna in Amsterdam Noord",
         "Swimwear :",
@@ -802,7 +810,7 @@
       ]
     },
     "https://crowdaboutnow.nl/campagnes/holy": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         ". -->",
         "Holy | CrowdAboutNow",
@@ -868,7 +876,7 @@
       ]
     },
     "https://www.desaunaboot.nl/": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "De Saunaboot",
         "top of page",
@@ -928,7 +936,7 @@
       ]
     },
     "https://www.desaunaboot.nl/boeken": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "BOEKEN | De Saunaboot",
         "top of page",
@@ -957,7 +965,7 @@
       ]
     },
     "https://sokisocialsauna.nl/": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "SOKI: Social Sauna, Ice Bath &amp; Listening Space in Utrecht",
         "Home",
@@ -1037,7 +1045,7 @@
       ]
     },
     "https://sokisocialsauna.nl/sessions.html": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Sessions | SOKI Social Sauna Utrecht",
         "Home",
@@ -1102,7 +1110,7 @@
       ]
     },
     "https://www.warmheartssauna.com/": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Floating Sauna Amsterdam | At Warm Hearts You Pay with Kindness",
         "top of page",
@@ -1170,7 +1178,7 @@
       ]
     },
     "https://deceuvel.nl/nl/badhus-sauna/": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Badhus sauna &#8211; De Ceuvel |",
         "Skip to content",
@@ -1239,7 +1247,7 @@
       ]
     },
     "https://naardesauna.nl/gids/strandsauna/": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Strandsauna en sauna aan zee: alle plekken aan de kust",
         "Naar de inhoud",
@@ -1434,7 +1442,7 @@
       ]
     },
     "https://naardesauna.nl/gids/sauna-amsterdam/": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Sauna Amsterdam: alle sauna&#x27;s, prijzen en badkleding",
         "Naar de inhoud",
@@ -1633,7 +1641,7 @@
       ]
     },
     "https://kuuma.nl/": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Kuuma Sauna - Your escape. Just around the corner",
         "Locaties",
@@ -1645,10 +1653,11 @@
         "Reserveer",
         "Login",
         "Menu",
-        "Temperatuur buiten Buiten 10.8°C",
+        "Temperatuur buiten Buiten 8.8°C",
+        "Amsterdam Marineterrein",
         "Temperatuur",
-        "Kuuma Amsterdam Noord 80°C",
-        "A wilder way to calm down.",
+        "Kuuma Amsterdam Marineterrein 80°C",
+        "Your escape. Just around the corner.",
         "Boek nu",
         "Wat is",
         "Kuuma°",
@@ -1687,7 +1696,6 @@
         "Geniet van spectaculaire uitzichten",
         "Verkwik je zintuigen met koud water",
         "Selecteer locatie",
-        "Amsterdam Marineterrein",
         "Amsterdam Noord",
         "Amsterdam Sloterplas",
         "Den Bosch",
@@ -1758,7 +1766,7 @@
       ]
     },
     "https://kuuma.nl/get-ready/": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Get ready - Kuuma° Sauna",
         "Locaties",
@@ -1818,13 +1826,20 @@
         "Kuuma Scheveningen staat op een mooie plek pal op het strand voor Hart Beach, met een fantastisch panoramisch uitzicht over de Noordzee. Neem een duik in het wilde water en geniet van spectaculaire zonsondergangen. Maak je sauna ervaring nog leuker met een hapje of drankje bij Hart Beach.",
         "Geopend tot april 2028",
         "Openingstijden: 06.45 - 23.45 uur",
-        "Aantal personen drop-in: max 24",
-        "Aantal personen groep: max 26",
-        "Partner: Hart Beach",
+        "Kuuma Scheveningen",
+        "Zin om even op te warmen? Boek een plek in een sessie en kom heerlijk saunaën. De hitte van de sauna, een koude duik in de zee en daarna weer opgeladen verder. Alleen, met z&#8217;n tweeën of met een paar vrienden: iedereen is welkom.",
+        "Boek je sessie in Scheveningen en kom lekker even tot rust.",
+        "Met een groep naar Kuuma Scheveningen",
+        "Kom je met vrienden, collega&#8217;s of je team? In Scheveningen staan twee saunacabines naast elkaar, dus er is volop ruimte voor een groep.",
+        "De hele sauna voor jullie",
+        "Boek een sessie voor 20 personen. Dan is de hele sauna, met beide cabines, helemaal van jullie. Bij een groepsboeking mag je ook nog 4 mensen gratis meenemen. Jij bepaalt dus zelf met hoeveel jullie komen.",
+        "Met een kleinere groep",
+        "Zijn jullie met minder? Boek dan 10 plekken en neem de linker cabine. De rechter cabine blijft open voor andere gasten. Overleg even vriendelijk met hen dat jullie de linker cabine als groep gebruiken. Zo is er ruimte voor iedereen.",
         "Waar kan ik me omkleden?",
         "Omkleden en douchen doe je in de omkleedruimte bij Hart Beach, vlak bij de Kuuma°-sauna. Je vindt hem in het hoofdgebouw van Hart Beach Surfschool (Strandweg 3B).",
         "De deur van het hek open je met dezelfde code als de sauna. Die staat in je boekingsbevestiging. De code werkt ook buiten de openingstijden van Hart Beach, dus je kunt er altijd terecht.",
         "Zo blijft de sauna warm en schoon voor iedereen.",
+        "Samen opwarmen, samen de zee in. Tot snel in Scheveningen!",
         "Wijk aan Zee",
         "Strand Zuiderbad 110, Wijk aan zee",
         "Kuuma Wijk aan Zee staat aan het strand bij Sunsea, met een fantastisch panoramisch uitzicht over de Noordzee. Neem een duik in het wilde water en geniet van spectaculaire zonsondergangen. Maak je sauna ervaring nog leuker met een hapje of drankje bij Sunsea.",
@@ -1850,7 +1865,7 @@
         "Openingstijden: 07.00- 22.45 uur",
         "Aantal personen drop-in: max 10",
         "Aantal personen groep: max 12",
-        "Partner: De Jongens",
+        "Samen met: De Jongens",
         "Den Bosch",
         "Van Veldekekade 35, 's-Hertogenbosch",
         "Openingstijden: 07.00 - 22.30",
@@ -1920,7 +1935,7 @@
       ]
     },
     "https://www.billiessauna.com/nl": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Home | Billies sauna",
         "top of page",
@@ -1971,7 +1986,7 @@
       ]
     },
     "https://www.billiessauna.com/nl/locations": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Locaties | Billies sauna",
         "top of page",
@@ -2002,7 +2017,7 @@
       ]
     },
     "https://hartbeach.nl/pages/sauna-scheveningen": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Kuuma Sauna: Ontspan aan zee bij Hart Beach Scheveningen",
         "Ga naar inhoud",
@@ -2122,7 +2137,7 @@
       ]
     },
     "https://surfenbeach.nl/kuuma-sauna/": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Kuuma Sauna - Surf en Beach - Strandpaviljoen",
         "Ga naar de inhoud",
@@ -2199,7 +2214,7 @@
       ]
     },
     "https://www.alohasurf.nl/aloha-x-dankjewellnessn-sauna-op-het-strand/": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "rows": [
         "Aloha x Dankjewellness - Aloha Beachclub Scheveningen",
         "Skip to content",
@@ -2388,319 +2403,5 @@
       ]
     }
   },
-  "pending": [
-    {
-      "url": "https://thesaunaclub.nl/",
-      "date": "2026-12-14",
-      "previous": "2026-12-07",
-      "added": [
-        "Geef cadeau",
-        "Koop rittenkaart",
-        "Kan ik mijn reservering annuleren of verplaatsen?",
-        "Bij The Sauna Club is het niet mogelijk om een reservering te annuleren en restitutie te ontvangen. Wel bieden wij de mogelijkheid om je reservering tot uiterlijk 24 uur voor aanvang van de geboekte sessie kosteloos te verplaatsen naar een andere datum of een ander tijdstip, op basis van beschikbaarheid."
-      ],
-      "removed": []
-    },
-    {
-      "url": "https://thesaunaclub.nl/locaties/",
-      "date": "2026-12-14",
-      "previous": "2026-12-07",
-      "added": [
-        "Kan ik mijn reservering annuleren of verplaatsen?",
-        "Bij The Sauna Club is het niet mogelijk om een reservering te annuleren en restitutie te ontvangen. Wel bieden wij de mogelijkheid om je reservering tot uiterlijk 24 uur voor aanvang van de geboekte sessie kosteloos te verplaatsen naar een andere datum of een ander tijdstip, op basis van beschikbaarheid."
-      ],
-      "removed": []
-    },
-    {
-      "url": "https://thesaunaclub.nl/reserveren/",
-      "date": "2026-12-14",
-      "previous": "2026-12-07",
-      "added": [
-        "Kan ik mijn reservering annuleren of verplaatsen?",
-        "Bij The Sauna Club is het niet mogelijk om een reservering te annuleren en restitutie te ontvangen. Wel bieden wij de mogelijkheid om je reservering tot uiterlijk 24 uur voor aanvang van de geboekte sessie kosteloos te verplaatsen naar een andere datum of een ander tijdstip, op basis van beschikbaarheid."
-      ],
-      "removed": []
-    },
-    {
-      "url": "https://www.badhus-amsterdam.nl/",
-      "date": "2026-12-14",
-      "previous": "2026-12-07",
-      "added": [
-        "badhus NDSM - coming January 2027! A beautiful new home in Noord is on its way. More details to come soon!"
-      ],
-      "removed": []
-    },
-    {
-      "url": "https://www.badhus-amsterdam.nl/noord",
-      "date": "2026-12-14",
-      "previous": "2026-12-07",
-      "added": [
-        "badhus NDSM - coming January 2027! A beautiful new home in Noord is on its way. More details to come soon!"
-      ],
-      "removed": []
-    },
-    {
-      "url": "https://stoom.amsterdam/nl",
-      "date": "2026-12-14",
-      "previous": "2026-12-07",
-      "added": [
-        "12 hotelkamers aan boord",
-        "Hotel 12 kamers, 7 sferen. Blijf slapen na het ritueel. Bekijk beschikbaarheid →",
-        "De sessies Social, Silent, Aufguss en Calming.",
-        "Twaalf kamers in zeven sferen, op het water.",
-        "zo 27 dec, 17:15 Immersive Brain Meditation &amp; Sauna with Ivar from Breathwork.Amsterdam at Stoom",
-        "Tickets → : Immersive Brain Meditation &amp; Sauna with Ivar from Breathwork.Amsterdam at Stoom",
-        "zo 03 jan, 10:45 New Year’s Resolution Day 2.0 – The Balance Method x Stoom",
-        "Tickets → : New Year’s Resolution Day 2.0 – The Balance Method x Stoom",
-        "Geef een saunacadeaubon",
-        "Prijzen en openingstijden",
-        "Zo kom je bij Stoom",
-        "Eerste keer naar de sauna"
-      ],
-      "removed": [
-        "14 hotelkamers aan boord",
-        "Hotel 14 kamers, 7 sferen. Blijf slapen na het ritueel. Bekijk beschikbaarheid →",
-        "Social, Silent, Aufguss en Calming sessies.",
-        "Veertien kamers in zeven sferen, op het water.",
-        "do 10 dec, 20:00 RISE Breathwork at Stoom",
-        "Tickets → : RISE Breathwork at Stoom",
-        "za 12 dec, 20:00 Stoom Goes Deeper with Joep Mencke",
-        "Tickets → : Stoom Goes Deeper with Joep Mencke"
-      ]
-    },
-    {
-      "url": "https://stoom.amsterdam/social-sauna",
-      "date": "2026-12-14",
-      "previous": "2026-12-07",
-      "added": [
-        "Session All sessions Aufguss Sauna Ritual Calming Sauna Session Drop-in Social Sauna 60 mins (Off-Peak) Saturday Morning Sauna Session Silent Sauna - A Moment of Stillness Social Sauna Sound Journey &amp; Sauna with de Gongluider van Amsterdam at Stoom Stoom Recovery Stoom goes deeper Stretch, Steam and Surrender Sunday Slow Down Sauna Session",
-        "MON 14 TUE 15 WED 16 THU 17 FRI 18 SAT 19 SUN 20",
-        "Two Saunas",
-        "Immersive Onyx Sauna",
-        "The large sauna, for up to 35 people. The IJ lies behind the glass, grey and wide, on every side.",
-        "Above the stoves hangs white onyx. Water made this stone, layer by layer, over thousands of years. With light behind it, it glows amber and red.",
-        "Then water goes over the hot rocks. It hisses, and a beat later the heat arrives.",
-        "Read the whole story",
-        "Red Light Therapy Sauna",
-        "Next to the large sauna there is a small wooden one with red and near-infrared light. It is open during every session; you walk in between rounds.",
-        "The panels give seven wavelengths, from 480 to 1060 nm. Red light stays in the skin, near-infrared goes deeper.",
-        "Which wavelength is for what",
-        "Questions and answers",
-        "How much does a sauna session at Stoom cost?",
-        "A ninety-minute session costs €20 on weekdays and €25 at the weekend. The Aufguss Ritual is €25. In the quiet daytime hours there is a sixty-minute drop-in for €12.50.",
-        "Prices and opening hours",
-        "Do I need to book?",
-        "Yes, always online and in advance. You can book until the session starts, as long as there are places left.",
-        "See the schedule and book",
-        "Can I wear swimwear in the sauna?",
-        "Yes, it is the rule. At Stoom you always wear swimwear: trunks, a swimsuit or a bikini.",
-        "Swimwear sauna",
-        "How do I get to Stoom?",
-        "Take the free GVB ferry from Amsterdam Central Station to NDSM. The crossing takes about fifteen minutes. Stoom is right next to the ferry landing, at NDSM-Pier 6, 1033 RE Amsterdam.",
-        "Route to Stoom",
-        "Read more",
-        "Location :",
-        "Sauna in Amsterdam Noord",
-        "Swimwear :",
-        "Swimwear sauna in Amsterdam",
-        "Aufguss :",
-        "The Aufguss Ritual",
-        "The ship :",
-        "A sauna on a boat",
-        "First visit :"
-      ],
-      "removed": [
-        "Session All sessions Aufguss Sauna Ritual Calming Sauna Session Drop-in Social Sauna 60 mins (Off-Peak) RISE Breathwork at Stoom Saturday Morning Sauna Session Silent Sauna - A Moment of Stillness Social Sauna Stoom Recovery Stoom goes deeper Stretch, Steam and Surrender Sunday Slow Down Sauna Session",
-        "MON 7 TUE 8 WED 9 THU 10 FRI 11 SAT 12 SUN 13",
-        "Bookings closed",
-        "Cancelled",
-        "Silent Sauna - A Moment of Stillness",
-        "20:15 • 1h 30m",
-        "Aufguss Sauna Ritual",
-        "Francesca Suarez · Sauna · 2 credits or €25"
-      ]
-    },
-    {
-      "url": "https://www.desaunaboot.nl/",
-      "date": "2026-12-14",
-      "previous": "2026-12-07",
-      "added": [],
-      "removed": [
-        "-->"
-      ]
-    },
-    {
-      "url": "https://sokisocialsauna.nl/",
-      "date": "2026-12-14",
-      "previous": "2026-12-07",
-      "added": [
-        "Highlights",
-        "Something special"
-      ],
-      "removed": []
-    },
-    {
-      "url": "https://deceuvel.nl/nl/badhus-sauna/",
-      "date": "2026-12-14",
-      "previous": "2026-12-07",
-      "added": [
-        "Petitie",
-        "Word ambassadeur",
-        "Gun De Ceuvel een Toekomst! Teken de petitie!",
-        "De Ceuvel staat op het spel. Jij kan helpen. Teken onze petitie en laat de Gemeente Amsterdam weten hoe belangrijk je de Ceuvel vindt.",
-        "Teken de petitie"
-      ],
-      "removed": [
-        "Toekomst",
-        "Word ambassadeur van De Ceuvel"
-      ]
-    },
-    {
-      "url": "https://naardesauna.nl/gids/strandsauna/",
-      "date": "2026-12-14",
-      "previous": "2026-12-07",
-      "added": [
-        "Sauna's per provincie",
-        "Drenthe",
-        "Flevoland",
-        "Friesland",
-        "Gelderland",
-        "Groningen",
-        "Limburg",
-        "Noord-Brabant",
-        "Noord-Holland",
-        "Overijssel",
-        "Utrecht",
-        "Zeeland",
-        "Zuid-Holland",
-        "Mis geen deal in jouw regio Zet een gratis deal-alert aan",
-        "Deal vanaf €111,00"
-      ],
-      "removed": [
-        "Deal-alert aanzetten Gratis mail zodra er een deal binnenkomt die past",
-        "Snel naar",
-        "Sauna open met kerst",
-        "Wat kost een dagje sauna?",
-        "Sauna met buitenbad",
-        "Privé sauna",
-        "Sauna cadeaubon",
-        "Voor het eerst naar de sauna",
-        "Echte, actuele deals",
-        "Hoe het werkt",
-        "Deal vanaf €79,00"
-      ]
-    },
-    {
-      "url": "https://naardesauna.nl/gids/sauna-amsterdam/",
-      "date": "2026-12-14",
-      "previous": "2026-12-07",
-      "added": [
-        "Sauna's per provincie",
-        "Drenthe",
-        "Flevoland",
-        "Friesland",
-        "Gelderland",
-        "Groningen",
-        "Limburg",
-        "Noord-Brabant",
-        "Noord-Holland",
-        "Overijssel",
-        "Utrecht",
-        "Zeeland",
-        "Zuid-Holland",
-        "Mis geen deal in jouw regio Zet een gratis deal-alert aan",
-        "Deal vanaf €170,27"
-      ],
-      "removed": [
-        "Deal-alert aanzetten Gratis mail zodra er een deal binnenkomt die past",
-        "Snel naar",
-        "Sauna open met kerst",
-        "Wat kost een dagje sauna?",
-        "Sauna met buitenbad",
-        "Privé sauna",
-        "Sauna cadeaubon",
-        "Voor het eerst naar de sauna",
-        "Echte, actuele deals",
-        "Hoe het werkt",
-        "Deal vanaf €172,40"
-      ]
-    },
-    {
-      "url": "https://kuuma.nl/",
-      "date": "2026-12-14",
-      "previous": "2026-12-07",
-      "added": [
-        "Temperatuur buiten Buiten 10.8°C",
-        "A wilder way to calm down.",
-        "Zaandam °",
-        "Zaandam"
-      ],
-      "removed": [
-        "Temperatuur buiten Buiten 6.2°C",
-        "The reset moment that fits your day."
-      ]
-    },
-    {
-      "url": "https://kuuma.nl/get-ready/",
-      "date": "2026-12-14",
-      "previous": "2026-12-07",
-      "added": [
-        "Zaandam",
-        "Geopend tot april 2028",
-        "Aantal personen drop-in: max 24",
-        "Aantal personen groep: max 26",
-        "Waar kan ik me omkleden?",
-        "Omkleden en douchen doe je in de omkleedruimte bij Hart Beach, vlak bij de Kuuma°-sauna. Je vindt hem in het hoofdgebouw van Hart Beach Surfschool (Strandweg 3B).",
-        "De deur van het hek open je met dezelfde code als de sauna. Die staat in je boekingsbevestiging. De code werkt ook buiten de openingstijden van Hart Beach, dus je kunt er altijd terecht.",
-        "Zo blijft de sauna warm en schoon voor iedereen.",
-        "Partner: Oase (Let op: van 20 december t/m 18 maart is Oase gesloten. De sauna blijft open, maar in deze periode kun je geen gebruikmaken van het toilet of de horeca van Oase.)",
-        "Oostzijde 381, 1508 EP, Zaandam",
-        "Kom ontspannen in onze sauna bij BAZ in Zaandam. Geniet van 75 minuten warmte en een prachtig uitzicht over de Zaan! Boek een drop-in sessie voor jezelf (en deel de sauna met anderen), of boek de hele sauna. Koel af met een douche, een bucket of een verfrissende duik in de Zaan.",
-        "Openingstijden: 07.00 - 23.00",
-        "Aantal personen: max 7",
-        "Partner: BAZ"
-      ],
-      "removed": [
-        "Aantal personen drop-in: max 8",
-        "Aantal personen groep: max 10",
-        "Partner: Oase"
-      ]
-    },
-    {
-      "url": "https://www.billiessauna.com/nl",
-      "date": "2026-12-14",
-      "previous": "2026-12-07",
-      "added": [
-        "Our biggest sauna has the best sea views and is available for private and shared sessions",
-        "Our private barrel sauna is super cosy and perfect for quality time with friends and family.",
-        "Our newest barrel sauna has a luxurious feel and has the option of butler service."
-      ],
-      "removed": [
-        "Onze grootste sauna heeft prachtig uitzicht over zee en is beschikbaar voor privé en gedeelde sessies.",
-        "Onze privé barrel sauna is super knus en perfect om quality time in door te brengen met vrienden en familie.",
-        "Onze nieuwste barrelsauna heeft een luxueuze uitstraling en biedt de mogelijkheid tot butlerservice."
-      ]
-    },
-    {
-      "url": "https://surfenbeach.nl/kuuma-sauna/",
-      "date": "2026-12-14",
-      "previous": "2026-12-07",
-      "added": [],
-      "removed": [
-        "2 VOOR 1 ACTIE"
-      ]
-    },
-    {
-      "url": "https://www.alohasurf.nl/aloha-x-dankjewellnessn-sauna-op-het-strand/",
-      "date": "2026-12-14",
-      "previous": "2026-12-07",
-      "added": [
-        "Surf voor Serious Request",
-        "14 december 2026"
-      ],
-      "removed": [
-        "20 oktober 2025"
-      ]
-    }
-  ]
+  "pending": []
 }

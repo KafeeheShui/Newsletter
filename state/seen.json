@@ -2460,6 +2460,78 @@
       ],
       "firstSeen": "2026-W50",
       "lastSeen": "2026-W50"
+    },
+    {
+      "key": "sauna-van-egmond-start-grootschalige-verbouwing-haarlem-nl",
+      "title": "Sauna van Egmond start grootschalige verbouwing",
+      "place": "Haarlem",
+      "country": "NL",
+      "status": "in aanbouw",
+      "urls": [
+        "https://www.saunavanegmond.nl/"
+      ],
+      "firstSeen": "2026-W52",
+      "lastSeen": "2026-W52"
+    },
+    {
+      "key": "nordiclifelab-amsterdam-start-crowdfunding-amsterdam-nl",
+      "title": "NordicLifeLab Amsterdam start crowdfunding",
+      "place": "Amsterdam",
+      "country": "NL",
+      "status": "aangekondigd",
+      "urls": [
+        "https://www.nordiclifelab.nl/assets/5c0ab60e03c37dd2270c429926f56e37326e99d6-BIgZ9e0W.png"
+      ],
+      "firstSeen": "2026-W52",
+      "lastSeen": "2026-W52"
+    },
+    {
+      "key": "coorie-sauna-officieel-van-start-in-heemstede-heemstede-nl",
+      "title": "Coorie Sauna officieel van start in Heemstede",
+      "place": "Heemstede",
+      "country": "NL",
+      "status": "geopend",
+      "urls": [
+        "https://www.cooriesauna.nl/"
+      ],
+      "firstSeen": "2026-W52",
+      "lastSeen": "2026-W52"
+    },
+    {
+      "key": "sauna-loyly-amsterdam-noord-crowdfunding-voor-groei-amsterdam-noord-nl",
+      "title": "Sauna Löyly Amsterdam-Noord crowdfunding voor groei",
+      "place": "Amsterdam-Noord",
+      "country": "NL",
+      "status": "aangekondigd",
+      "urls": [
+        "https://loyly.amsterdam/"
+      ],
+      "firstSeen": "2026-W52",
+      "lastSeen": "2026-W52"
+    },
+    {
+      "key": "kuuma-sauna-breidt-netwerk-van-mobiele-units-uit-in-nederland-amsterdam-nl",
+      "title": "Kuuma Sauna breidt netwerk van mobiele units uit in Nederland",
+      "place": "Amsterdam",
+      "country": "NL",
+      "status": "geopend",
+      "urls": [
+        "https://kuuma.nl/"
+      ],
+      "firstSeen": "2026-W52",
+      "lastSeen": "2026-W52"
+    },
+    {
+      "key": "holy-amsterdam-crowdfunding-voor-kerktransformatie-naar-sauna-en-cafe-amsterdam-",
+      "title": "Holy Amsterdam: Crowdfunding voor kerktransformatie naar sauna en café",
+      "place": "Amsterdam-Noord",
+      "country": "NL",
+      "status": "aangekondigd",
+      "urls": [
+        "https://pretwerk.nl/oude-kerk-in-amsterdam-noord-wordt-sauna-en-caf%C3%A9/"
+      ],
+      "firstSeen": "2026-W52",
+      "lastSeen": "2026-W52"
     }
   ]
 }
