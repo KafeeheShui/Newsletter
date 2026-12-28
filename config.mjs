@@ -64,6 +64,9 @@ export const MARKET_QUERIES = {
   Duitsland: `${WINDOW.de}, Deutschland (NRW, Niedersachsen, Hamburg, Bremen, Berlin, Brandenburg, Schleswig-Holstein, Mecklenburg-Vorpommern): neue Strandbar OR Gastronomie am Wasser OR neuer Yachthafen/Marina OR neues Strandbad OR 'Baden wieder erlaubt' OR neue Badestelle OR Sauna am See/Hafen OR mobile Sauna am Wasser OR Betreiber gesucht Freizeit OR Ausschreibung Gastronomie Hafen. Bevorzuge kommunale und regionale Quellen.`,
 };
 
+// Eén gerichte Barcelona-zoekpass per editie, naast de landelijke Spanje-pass.
+export const BARCELONA_QUERY = `${WINDOW.es}, Barcelona y área metropolitana (Barceloneta, Port Olímpic, Bogatell, Badalona, Port Fòrum, Castelldefels, Sitges). Buscar noticias y cambios verificables en la escena wellness: sauna social, sauna comunitaria, sauna finlandesa, sauna exterior con vistas al mar, contrast therapy, baños de hielo, cold plunge, recovery studios, breathwork, infrared y bienestar deportivo. Consultar operadores (ILO Studios, KOLD BCN, The Recovery Crew, ROKKA Studio, Termas Bonay y PORVAPOR) y descubrir nuevos proyectos en catalán, castellano e inglés. Buscar aperturas, cierres, expansiones, tarifas por sesión, abonos, aforo, horarios estacionales, colaboraciones y señales de demanda verificables. Buscar también ubicaciones panorámicas junto al mar, clubes náuticos, deportivos, beach clubs, hoteles con espacio exterior y concesiones/licencias para posibles socios de implantación. Separar competencia outdoor directa de referencias indoor de recuperación. Priorizar fuentes originales y prensa local; no inferir ocupación a partir de disponibilidad.`;
+
 export const TRENDWATCH_QUERY = `${WINDOW.en}: UK community sauna OR seaside/beach sauna OR sauna hub OR sauna membership/crowdfunding; Denmark havnebad OR saunaklub OR vinterbadning OR havneudvikling rekreativ. New openings, business/exploitation models, municipal cooperation. Prefer original local sources.`;
 
 // Profielen — elk een aparte nieuwsbrief met eigen scope, taal, geheugen en
@@ -82,11 +85,11 @@ export const PROFILES = {
     language: "Nederlands",
     memoryDir: "state/iberia",
     subdir: "iberia",
-    marketsLabel: "Spanje en Portugal — steden en kust, inclusief eilanden",
+    marketsLabel: "Spanje en Portugal — met extra focus op Barcelona en de Catalaanse kust",
     subject: "eräSauna Spanje & Portugal — drop-in sauna- en horecamonitor",
     promptFile: "EDITORIAL-IBERIA.md",
     sectionKeys: ["signals", "competitors", "hubs", "locations", "partners", "swimming", "watchlist", "actions"],
-    focus: "Uitsluitend Spanje en Portugal. Hoogste prioriteit: nieuwe of aangekondigde publiek toegankelijke outdoor drop-in-, community- en pop-upsauna's in steden en aan de kust. Ook vroege plannen en pilots volgen. Controleer of losse/gedeelde sessies mogelijk zijn; privéverhuur is geen bewezen directe drop-in concurrent. Nieuwe horeca alleen bij een concrete buitenlocatie of samenwerkingskans voor dit concept. Geen algemene hotelspa's, indoor thermen, apparatuurwinkels of willekeurige restaurantopeningen. Bij weinig bewijs geen markttrend of afwezigheid van concurrenten claimen.",
+    focus: "Uitsluitend Spanje en Portugal, met Barcelona en de omliggende Catalaanse kust als geografische prioriteit voor marktvalidatie en mogelijke franchise-uitrol. Hoogste prioriteit: publiek toegankelijke outdoor drop-in-, community- en pop-upsauna's; vergelijk ook in Barcelona specifiek relevante indoor social sauna, contrasttherapie, cold plunge, infrarood, breathwork en sportherstel met concrete commerciële signalen (openingen, sluitingen, prijzen, capaciteit, abonnementen, uitbreiding, samenwerkingen en aantoonbare vraag). Deze Barcelona-uitzondering gaat voor op algemene uitsluitingen voor indoor wellness en geldt in alle onderzoekslagen. Maak onderscheid tussen directe outdoor concurrenten en indirecte wellness-/recoverybenchmarks; privéverhuur is geen bewezen directe drop-in concurrent. Volg ook concrete locatie- en partnerkansen aan zee, havens, sportclubs, beachclubs, hotels met geschikte buitenruimte en vergunningen/concessies. Rest van Spanje en heel Portugal (incl. eilanden) blijven met bestaande criteria in de monitoring. Geen algemene hotelspa's, beauty, apparatuurwinkels of willekeurige horeca zonder concrete relevantie. Alleen verifieerbare nieuwe ontwikkelingen en materiële updates; geen bezetting afleiden uit boekingsbeschikbaarheid of marktgroei claimen op basis van losse signalen.",
   },
   main: {
     markets: ["Nederland"], trendwatch: false, language: "Nederlands",
